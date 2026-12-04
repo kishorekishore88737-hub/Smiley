@@ -671,7 +671,7 @@ footer {
     }
 }
 
-
+```
 ## OUTPUT
 
 <img width="1517" height="872" alt="Screenshot 2026-12-04 104801" src="https://github.com/user-attachments/assets/fe0c424c-1b09-446b-85e0-8f84d43176a6" />
